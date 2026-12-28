@@ -1,0 +1,1 @@
+Python notebook execution: five sample exercises completed. Edge-case assertions passed for factorial (0, 1, 5, negative input) and prime checking (negative, 0, 1, 2, 29, 30). Full notebook outputs are stored in Python_Exercises.ipynb.
