@@ -1,0 +1,6 @@
+Java compilation and sample/edge-case tests: 15/15 passed. All five programs compiled successfully with javac.
+Grade calculator: 85, 95, 40, 120.
+Palindrome: 121, 123, 0.
+Natural-number sum: 10, 0, -1.
+Armstrong: 153, 370, 123.
+Number pattern: 3 rows, invalid 0 rows.
