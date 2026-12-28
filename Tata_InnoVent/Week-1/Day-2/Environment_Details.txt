@@ -1,0 +1,4 @@
+Student laptop OS: Windows 11 (student-provided)
+Laptop verification: PENDING
+Commands: java -version; javac -version; code --version; git --version
+No system-wide Java installation was performed.
