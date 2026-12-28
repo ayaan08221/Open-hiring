@@ -1,0 +1,4 @@
+Student laptop OS: Windows 11 (student-provided)
+Laptop verification: PENDING
+Commands: py --version; python --version; py -m pip --version; jupyter notebook --version; git --version
+The separate authoring runtime is Linux and must not be treated as the student's laptop result.
